@@ -1,0 +1,11 @@
+
+# Playwright
+node_modules/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+/report
+.github/skills
+.playwright-cli/
+.playwright-mcp/
+playwright-report/

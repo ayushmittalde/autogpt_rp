@@ -1,0 +1,34 @@
+{
+  "name": "rp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ayushmittalde/RP.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ayushmittalde/RP/issues"
+  },
+  "homepage": "https://github.com/ayushmittalde/RP#readme",
+  "devDependencies": {
+    "@faker-js/faker": "^10.3.0",
+    "@playwright/test": "^1.58.0",
+    "@types/node": "^25.0.10",
+    "clsx": "^2.1.1",
+    "dotenv": "^17.2.4",
+    "lodash": "^4.17.23",
+    "tailwind-merge": "^3.4.0",
+    "uuid": "^13.0.0"
+  },
+  "dependencies": {
+    "typescript": "^5.9.3"
+  }
+}
